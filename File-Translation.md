@@ -1,0 +1,1 @@
+This is the file where we will have information about translating the files 
