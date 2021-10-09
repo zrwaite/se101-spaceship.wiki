@@ -62,28 +62,28 @@
 		* UFODriveParticles.cs
 		* UFODriveParticles.cs
 	* GameCore.tscn
-# Here is a list of files that we won't be translating: 
-* ## Scenes
-	* ### Ships
-		* BebopColonyShip.tscn
-		* BismarkColonyShip.tscn
-		* EnterpriseColonyShip.tscn
-		* EventHorizonColonyShip.tscn
-		* FlyingDutchmanColonyShip.tscn
-		* GalacticaColonyShip.tscn
-		* MilanoColonyShip.tscn
-		* NormandyColonyShip.tscn
-		* NostromoColonyShip.tscn
-		* PillarOfAutumnColonyShip.tscn
-		* PlanetExpressColonyShip.tscn
-		* RamaColonyShip.tscn
-		* RedDwarfColonyShip.tscn
-		* SerenityColonyShip.tscn
-		* SSAnneColonyShip.tscn
-		* Thunderbird3ColonyShip.tscn
-		* YamatoColonyShip.tscn
-	* ### SolarSystemBackgrounds
-		* ParallaxSpaceBackground.tscn
+* ## Scripts
+	* ### Galaxy
+		* GalaxyMapNodeData.cs
+		* GalaxyMapNode.cs
+		* GalaxyMapEdgeData.cs
+		* GalaxyMapEdge.cs
+		* GalaxyMap.cs
 	* ### SpaceObjects
-		* SpaceMaterialSignature.tscn
-	
+		* WarpGate.cs
+		* Torpedo.cs
+		* SpaceObject.cs
+		* SpaceMaterialSignature.cs
+		* IHasScanSignature.cs
+		* IHasCollisionRadius.cs
+		* IDamageReceiver.cs
+		* AsteroidDebris.cs
+		* Asteroid.cs
+	* ### UIScripts
+		* MissionAccomplishedUI.cs
+	* SolarSystemNames.cs
+	* SimulationMode.cs
+	* ShipNames.cs
+	* RandomNumberUtility.cs
+	* MainCamera.cs
+	* GameCore.cs
