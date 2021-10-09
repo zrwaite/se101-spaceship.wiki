@@ -4,30 +4,30 @@
 
 ## Tasks! Find your todo list [here](https://github.com/zrwaite/SpaceshipJavascript/wiki/Tasks)
 
-## Translation of Javascript resources
 Find file translation information [here](https://github.com/zrwaite/SpaceshipJavascript/wiki/File-Translation)
 
 ## Big Design Decisions
 
 ### Multiple Spaceships:
-Every spaceship starts at the same point
-No collision between spaceships
+* Every spaceship starts at the same point
+* No collision between spaceships
+
 ### Multiple Galaxies: 
-Only render one galaxy/solar system at a time
-Wait for either all ships to go through warp gate, or user to click "Move to next"
+* Only render one galaxy/solar system at a time
+* Wait for either all ships to go through warp gate, or user to click "Move to next"
 
 ### Concurrency? 
-We aren't going to use concurrency for now, a simple game loop should work
-Call update function, then call game function
-Throttled for 60Hz
+* We aren't going to use concurrency for now, a simple game loop should work
+* Call update function, then call game function
+* Throttled for 60Hz
 
 ### Libraries:
-If a library is needed, try to keep it small 
-For example, the library we are using for vector calculations is only about 100 lines of javascript
+* If a library is needed, try to keep it small 
+* For example, the library we are using for vector calculations is only about 100 lines of javascript
 
 ### Game engine:
-We are not going to use a game engine, we will use html canvas and organize the files ourselves. 
-Canvas will have camera toggle options:
+* We are not going to use a game engine, we will use html canvas and organize the files ourselves. 
+* Canvas will have camera toggle options:
 	1. Solar system view: zoomed out, single page
 	2. Ship view: zoomed in, moving background
 
