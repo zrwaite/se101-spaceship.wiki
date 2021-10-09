@@ -2,6 +2,8 @@
 
 ## Most of our project planning will happen here. 
 
+## Tasks! Find your todo list [here] (https://github.com/zrwaite/SpaceshipJavascript/wiki/Tasks)
+
 ## Translation of Javascript resources
 Find file translation information [here](https://github.com/zrwaite/SpaceshipJavascript/wiki/File-Translation)
 
