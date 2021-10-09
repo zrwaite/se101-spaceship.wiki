@@ -1,8 +1,11 @@
 # Tasks that need to be accomplished
 
 *Click on your name to jump to your tasks*
+
 Some tasks should be done with help from others - watch for that before beginning to translate code from C#/Godot into JavaScript/Json.
+
 Example translations will soon be available [here]()
+
 Edit Tasks.md to indicate which tasks are complete.
 
 [Zac](#zac) [Josiah](#josiah) [Haoyu](#haoyu) [Jason](#jason) [Nathan](#nathan) [George](#george) [Benjamin](#benjamin) [Justin](#justin) [Bjon](#bjon) [Kevin](#kevin)
