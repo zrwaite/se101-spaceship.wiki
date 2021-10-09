@@ -81,9 +81,4 @@
 		* Asteroid.cs
 	* ### UIScripts
 		* MissionAccomplishedUI.cs
-	* SolarSystemNames.cs
-	* SimulationMode.cs
-	* ShipNames.cs
-	* RandomNumberUtility.cs
-	* MainCamera.cs
 	* GameCore.cs

@@ -2,25 +2,32 @@
 
 ## Most of our project planning will happen here. 
 
+## Translation of Javascript resources
+Find file translation information [here](https://github.com/zrwaite/SpaceshipJavascript/wiki/File-Translation)
+
 ## Big Design Decisions
 
-### Physics: library or hand-rolled?
+### Multiple Spaceships:
+Every spaceship starts at the same point
+No collision between spaceships
+### Multiple Galaxies: 
+Only render one galaxy/solar system at a time
+Wait for either all ships to go through warp gate, or user to click "Move to next"
 
-Matter.js is a physics library.
+### Concurrency? 
+We aren't going to use concurrency for now, a simple game loop should work
+Call update function, then call game function
+Throttled for 60Hz
 
-Phaser.io is a Javascript game engine.
+### Libraries:
+If a library is needed, try to keep it small 
+For example, the library we are using for vector calculations is only about 100 lines of javascript
 
-### Multiple Spaceships: how?
+### Game engine:
+We are not going to use a game engine, we will use html canvas and organize the files ourselves. 
+Canvas will have camera toggle options:
+	1. Solar system view: zoomed out, single page
+	2. Ship view: zoomed in, moving background
 
-### Multiple Galaxies: how?
-
-### Concurrency?
-
-On a conceptual level it seems intuitive for each object in the solar system to be its own thread.
-
-However, game engines like Godot/Unity are, at least conceptually, single-threaded: there is a main game loop that updates each object at some refresh rate, such as 60 Hz.
-
-
-## Translation of Javascript resources
-
-Find file translation information [here](https://github.com/zrwaite/SpaceshipJavascript/wiki/File-Translation)
+### Physics engine:
+If we decide that a physics engine is needed for more game speed, we will look further into matter.js
