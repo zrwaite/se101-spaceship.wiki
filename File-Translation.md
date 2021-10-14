@@ -2,21 +2,21 @@
 
 TSCN --> JSON
 1. Most things in tscn are stored as nodes, we will have a different structure
-2. "Nodes" should be an array called objects
-3. Attributes that don't need to be added:
+1. "Nodes" should be an array called objects
+1. Attributes that don't need to be added:
 	1. node: parent
-	2. node: type
-	3. node: z_index
-	4. ext_resource: type
-4. Objects/variables that don't need to be added:
+	1. node: type
+	1. node: z_index
+	1. ext_resource: type
+1. Objects/variables that don't need to be added:
 	1. gdscene
-	2. Paths
-		1. startingNodePath 
-		2. nodeAPath, nodeBPath, etc
-		3. (Create array called paths with name like startingPath and link)
-5. The position attribute is outside of godot's node object, but add it to the json object. 
-2. Resources should be an array of objects, for things like links
-3. 
+	1. Edges node
+1. Some attributes aren't within the [ ... ] but if they are directly below they still apply to the object above. Example: 
+	* [node name="Sol System" instance=ExtResource( 5 )]
+	* position = Vector2( 148.049, 407.134 )	
+	* ^ Position is included in that object
+1. Make sure to add position to object like above, but don't include Vector2, write {x: 148, y: 407}
+1. ext_resource --> Resources as an array of objects, for things like links with reference ids
 # This is a list of files that have to be translated:
 * ## Scenes
 	* ### GalaxyMaps
