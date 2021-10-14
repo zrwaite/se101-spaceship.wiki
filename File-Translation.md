@@ -1,4 +1,16 @@
+# File translation standards:
 
+TSCN --> JSON
+1. Most things in tscn are stored as nodes, we will have a different structure
+2. Attributes that don't need to be added:
+	1. node: parent
+	2. node: type
+	3. ext_resource: type
+3. Objects/variables that don't need to be added:
+	1. gdscene
+	2. startingNodePath
+2. Resources should be an array of objects, for things like links
+3. 
 # This is a list of files that have to be translated:
 * ## Scenes
 	* ### GalaxyMaps
