@@ -39,9 +39,7 @@ Click edit on the top right Tasks.md to indicate which tasks are complete.
 - [ ] Translate the following files into json (In Sandbox/Scenes/GalaxyMaps)
 	- [ ] GalaxyMapAlpha.tscn
 	- [ ] GalaxyMapBeta.tscn
-	- [ ] GalaxyMapEdge.tscn
 	- [ ] GalaxyMapGamma.tscn
-	- [ ] GalaxyMapNode.tscn
 - [ ] Translate the following files into json (In Sandbox/Scenes/SolarSystems)
 	- [ ] Yennefer System.tscn
 	- [ ] Wolf 359 System.tscn
