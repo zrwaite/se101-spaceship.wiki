@@ -29,6 +29,7 @@ Find file translation information [here](https://github.com/zrwaite/SpaceshipJav
 * If a library is needed, try to keep it small
 * Using libraries that are maintained & tested are ideal
 * For example, the library we are using for vector calculations is only about 100 lines of javascript
+* [List of Classes/Methods that we need implementations for](https://docs.google.com/document/d/1mfE7YpkCh2F89YwdOgCaoTlIFWHrZ09tiCPC6n7ehuk/edit?usp=sharing)
 
 ### Game engine:
 * We are not going to use a game engine, we will use html canvas and organize the files ourselves. 
