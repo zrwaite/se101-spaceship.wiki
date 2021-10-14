@@ -3,6 +3,38 @@
 TSCN --> JSON
 1. Most things in tscn are stored as nodes, we will have a different structure
 1. "Nodes" should be an array called objects = [{name='', type=''},{etc}]
+1. [ ext_resource ] --> links [{object}, {object}]
+	* ^Add all ext_resource into one array
+1. File should look at a basic level like this:
+	``` 
+	{	
+		links: [
+			{
+				path="res://Sandbox/Scenes/GalaxyMaps/GalaxyMapNode.tscn",
+				type: "PackedScene",
+				id:1
+			},
+			{
+				path: "res://Sandbox/Sprites/SpaceObjects/Asteroid.png",
+				type: "Texture",
+				id:2
+			},
+		]
+		objects: [
+			{
+				name: "Sol System",
+				link: 1,
+				position: {x:5, y:6}
+			},
+			{
+				name: "Asteroid1",
+				type: "Asteroid",
+				img: 2,
+				position: {x:50, y:60}
+			},
+		],
+	} 
+	```
 1. Some attributes aren't within the [ ... ] but if they are directly below they still apply to the object above. Example: 
 	* [node name="Sol System" instance=ExtResource( 5 )]
 	* position = Vector2( 148.049, 407.134 )	
@@ -14,16 +46,17 @@ TSCN --> JSON
 1. Attributes that don't need to be added:
 	1. node: 
 		* type, z_index, collision_mask, collision_layer, contacts_reported, contact_monitor, linear_damp, angular_damp, scale, materialSignatureNodePath, collisionShapeNodePath, any data about edges
-	1. ext_resource: type
-1. Replace 'parent' with 'type' when it makes sense (When parent is 'warpgate', add that, but not '.')
+1. Replace 'parent' with 'type' when it makes sense (When parent is 'warpgate', add that, but not '.', 'Nodes', 'Node2D', etc)
 1. position = Vector2(5,6) --> {x:5, y:6}
-1. [ ext_resource ] --> links [{object}, {object}]
-	* ^Add all ext_resource into one array
 1. instance=ExtResource( 5 ) --> link=5
 1. script=ExtResource( 5 ) --> script=5
 1. resource=ExtResource( 5 ) --> img=5
 1. destinationSolarSystemName = "Sirius System" --> to = "Sirius System"
 1. Round any numbers to save time 196.7749 --> 197
+1. ext_resource types:
+	* Texture --> img
+	* PackedScene --> json
+	* Script --> script
 # This is a list of files that have to be translated:
 * ## Scenes
 	* ### GalaxyMaps
