@@ -19,7 +19,7 @@ TSCN --> JSON
 				type: "Texture",
 				id:2
 			},
-		]
+		],
 		objects: [
 			{
 				name: "Sol System",
@@ -32,7 +32,7 @@ TSCN --> JSON
 				img: 2,
 				position: {x:50, y:60}
 			},
-		],
+		]
 	} 
 	```
 1. Some attributes aren't within the [ ... ] but if they are directly below they still apply to the object above. Example: 
