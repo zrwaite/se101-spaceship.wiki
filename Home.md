@@ -18,12 +18,18 @@ Find file translation information [here](https://github.com/zrwaite/SpaceshipJav
 
 ### Concurrency? 
 * We aren't going to use concurrency for now, a simple game loop should work
+	* Unless explicit extra threads created, improvements might be minimal due to likely non-blocking calls
 * Call update function, then call game function
+	* Can wrap Spaceship update functions in Promises to resolve at same time
+		* Reject promise if timeout is exceeded (ensures refresh rate can be maintained)
+		* Resolved promised indicates successful update
 * Throttled for 60Hz
 
 ### Libraries:
-* If a library is needed, try to keep it small 
+* If a library is needed, try to keep it small
+* Using libraries that are maintained & tested are ideal
 * For example, the library we are using for vector calculations is only about 100 lines of javascript
+* [List of Classes/Methods that we need implementations for](https://docs.google.com/document/d/1mfE7YpkCh2F89YwdOgCaoTlIFWHrZ09tiCPC6n7ehuk/edit?usp=sharing)
 
 ### Game engine:
 * We are not going to use a game engine, we will use html canvas and organize the files ourselves. 
