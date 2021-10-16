@@ -11,12 +11,12 @@ TSCN --> JSON
 		links: [
 			{
 				path="res://Sandbox/Scenes/GalaxyMaps/GalaxyMapNode.tscn",
-				type: "PackedScene",
+				type: "json",
 				id:1
 			},
 			{
 				path: "res://Sandbox/Sprites/SpaceObjects/Asteroid.png",
-				type: "Texture",
+				type: "img",
 				id:2
 			},
 		],
