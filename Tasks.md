@@ -68,7 +68,7 @@ Click edit on the top right Tasks.md to indicate which tasks are complete.
 	- [ ] RegularExplosion.tscn
 	- [ ] ThursterParticles.tscn
 	- [ ] UFODriveParticles.cs
-	- [ ] UFODriveParticles.cs
+	- [ ] UFODriveParticles.tscn
 - [ ] Translate these files from cs to js (In Sandbox/Scripts/Galaxy) 
 	- [ ] GalaxyMap.cs (Work with Jason)
 	- [ ] GalaxyMapEdge.cs
