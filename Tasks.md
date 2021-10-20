@@ -72,9 +72,9 @@ Click edit on the top right Tasks.md to indicate which tasks are complete.
 - [ ] Translate these files from cs to js (In Sandbox/Scripts/Galaxy) 
 	- [ ] GalaxyMap.cs (Work with Jason)
 	- [ ] GalaxyMapEdge.cs
+	- [ ] GalaxyMapEdgeData.cs
 	- [ ] GalaxyMapNodeData.cs
 	- [ ] GalaxyMapNode.cs
-	- [ ] GalaxyMapEdgeData.cs
 
 ### Justin:
 - [ ] Translate these files from cs to js or tscn to json (In Sandbox/Scenes/UIScenes) (Get help from Jason where needed)
