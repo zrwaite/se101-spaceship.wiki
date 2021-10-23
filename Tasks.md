@@ -66,7 +66,7 @@ Click edit on the top right Tasks.md to indicate which tasks are complete.
 - [ ] Translate these files from cs to js or tscn to json (In Sandbox/Scenes/VFX)
 	- [ ] RegularExplosion.cs
 	- [ ] RegularExplosion.tscn
-	- [ ] ThursterParticles.tscn
+	- [ ] ThrusterParticles.tscn
 	- [ ] UFODriveParticles.cs
 	- [ ] UFODriveParticles.tscn
 - [ ] Translate these files from cs to js (In Sandbox/Scripts/Galaxy) 
