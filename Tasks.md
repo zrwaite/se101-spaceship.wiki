@@ -71,6 +71,7 @@ Click edit on the top right Tasks.md to indicate which tasks are complete.
 	- [ ] UFODriveParticles.tscn
 - [ ] Translate these files from cs to js (In Sandbox/Scripts/Galaxy) 
 	- [ ] GalaxyMap.cs (Work with Jason)
+	- [ ] GalaxyMapData.cs
 	- [ ] GalaxyMapEdge.cs
 	- [ ] GalaxyMapEdgeData.cs
 	- [ ] GalaxyMapNode.cs
