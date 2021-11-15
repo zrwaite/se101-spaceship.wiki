@@ -4,6 +4,8 @@
 
 ## Tasks! Find your todo list [here](https://github.com/zrwaite/SpaceshipJavascript/wiki/Tasks)
 
+Find the live game [here](https://zrwaite.github.io/SpaceshipJavascript/)
+
 Find file translation information [here](https://github.com/zrwaite/SpaceshipJavascript/wiki/File-Translation)
 
 ## Big Design Decisions
